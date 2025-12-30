@@ -32,6 +32,14 @@
 (mapc #'disable-theme custom-enabled-themes)
 (load-theme 'darktooth t)
 
+;; indent guides
+(unless (package-installed-p 'highlight-indent-guides)
+  (package-refresh-contents)
+  (package-install 'highlight-indent-guides))
+(require 'highlight-indent-guides)
+(setq highlight-indent-guides-method 'character)
+(add-hook 'prog-mode-hook 'highlight-indent-guides-mode)
+
 ;; nerd-icons
 (unless (package-installed-p 'nerd-icons)
   (package-install 'nerd-icons))
