@@ -37,7 +37,7 @@
   (package-refresh-contents)
   (package-install 'highlight-indent-guides))
 (require 'highlight-indent-guides)
-(setq highlight-indent-guides-method 'character)
+(setq highlight-indent-guides-method 'bitmap)
 (add-hook 'prog-mode-hook 'highlight-indent-guides-mode)
 
 ;; nerd-icons
